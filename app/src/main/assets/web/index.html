@@ -4785,13 +4785,13 @@ const SendRobuxSheet = (() => {
 
   function sentPage(n) {
     return `
-      <div style="display:flex;flex-direction:column;align-items:center;flex:1;padding-top:60px">
+      <div style="display:flex;flex-direction:column;align-items:center;flex:1;padding-top:44px">
         <svg width="62" height="62" viewBox="0 0 90 90" aria-hidden="true">
           <circle cx="45" cy="45" r="42" fill="none" stroke="rgb(150,152,160)" stroke-width="3"/>
           <path d="M28 46 L40 58 L63 33" fill="none" stroke="rgb(230,231,235)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <div style="font-size:15px;font-weight:500;margin-top:20px">You sent ${Format.grouped(n)} Robux</div>
-        <button class="blue" data-a="sdone" style="margin-top:auto;margin-bottom:24px;height:41px;width:100%;border-radius:9px;font-size:16px;font-weight:700">OK</button>
+        <div style="font-size:15px;font-weight:500;margin-top:22px">You sent ${Format.grouped(n)} Robux</div>
+        <button class="blue" data-a="sdone" style="margin-top:auto;margin-bottom:28px;height:41px;width:100%;border-radius:9px;font-size:16px;font-weight:700">OK</button>
       </div>`;
   }
 
@@ -4876,7 +4876,7 @@ const SendRobuxSheet = (() => {
     const n = amountValue();
     if (Profile.send(st.profile, n)) {
       sent = { n }; reviewing = false;
-      $("s-send").style.height = "42%";   // the success sheet is shorter, as in Roblox
+      $("s-send").style.height = "46%";   // the success sheet is shorter, as in Roblox
       save(); renderMenu(); Home.render(); render();
     } else alertNotSent();
   }
