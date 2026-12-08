@@ -4784,13 +4784,13 @@ const SendRobuxSheet = (() => {
 
   function sentPage(n) {
     return `
-      <div style="display:flex;flex-direction:column;align-items:center;flex:1;padding-top:70px">
-        <svg width="90" height="90" viewBox="0 0 90 90" aria-hidden="true">
-          <circle cx="45" cy="45" r="42" fill="none" stroke="rgb(150,152,160)" stroke-width="3"/>
-          <path d="M28 46 L40 58 L63 33" fill="none" stroke="rgb(230,231,235)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <div style="display:flex;flex-direction:column;align-items:center;flex:1;padding-top:96px">
+        <svg width="150" height="150" viewBox="0 0 90 90" aria-hidden="true">
+          <circle cx="45" cy="45" r="42" fill="none" stroke="rgb(150,152,160)" stroke-width="1.6"/>
+          <path d="M29 46 L40 57 L62 34" fill="none" stroke="rgb(230,231,235)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        <div style="font-size:17px;font-weight:500;margin-top:24px">You sent ${Format.grouped(n)} Robux</div>
-        <button class="blue" data-a="sdone" style="margin-top:auto;margin-bottom:24px">OK</button>
+        <div style="font-size:22px;font-weight:400;margin-top:34px">You sent ${Format.grouped(n)} Robux</div>
+        <button class="blue" data-a="sdone" style="margin-top:auto;margin-bottom:24px;height:48px;width:100%;border-radius:10px;font-size:18px;font-weight:700">OK</button>
       </div>`;
   }
 
